@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edward's Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #001F3F; /* dark navy blue */
+            color: white;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background: url('path/to/your/hero-image.jpg') no-repeat center center/cover;
+            animation: fadeIn 1s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .hero {
+            text-align: center;
+        }
+        .about, .portfolio, .skills, .testimonials, .contact {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .portfolio-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .portfolio-item {
+            margin: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #005F8D; /* lighter navy blue */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="hero">
+            <h1>Welcome to Edward's Portfolio</h1>
+            <p>Developer | Creator | Innovator</p>
+            <button>Contact Me</button>
+        </div>
+    </header>
+    <section class="about">
+        <h2>About Me</h2>
+        <p>Hello! I'm Edward, a passionate developer with a love for creating interactive and engaging digital experiences.</p>
+    </section>
+    <section class="portfolio">
+        <h2>My Work</h2>
+        <div class="portfolio-gallery">
+            <div class="portfolio-item">Project 1</div>
+            <div class="portfolio-item">Project 2</div>
+            <div class="portfolio-item">Project 3</div>
+        </div>
+    </section>
+    <section class="skills">
+        <h2>Skills</h2>
+        <p>JavaScript, HTML, CSS, React, Node.js, 3D Graphics</p>
+    </section>
+    <section class="testimonials">
+        <h2>What Clients Say</h2>
+        <p>"Edward is a fantastic developer!" - Happy Client</p>
+    </section>
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2026 Edward's Portfolio</p>
+    </footer>
+</body>
+</html>
